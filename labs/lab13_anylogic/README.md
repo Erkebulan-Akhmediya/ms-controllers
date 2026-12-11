@@ -10,7 +10,7 @@
 |---|---|---|
 | `Gen` | параметр `frequency` (double, 2), событие `event` (Timeout, Cyclic, период `1/frequency`), порт `tick` | действие события: `tick.send(new Object());` |
 | `Counter` | параметр `n` (int, 0), порты `tick`, `overflow` | порт `tick`, *On receive*: `if (n != 9) { n++; } else { n = 0; overflow.send(msg); }` |
-| `Main` | `gen`, `counter0`, `counter1`, `counter2`, бегунок `frequency` 0,5–50 | связи: `gen.tick → counter0.tick`, `counter0.overflow → counter1.tick`, `counter1.overflow → counter2.tick` |
+| `Model` | `gen`, `counter0`, `counter1`, `counter2`, бегунок `frequency` 0,5–50 | связи: `gen.tick → counter0.tick`, `counter0.overflow → counter1.tick`, `counter1.overflow → counter2.tick` |
 
 В презентации `Counter`: чёрный прямоугольник 60×100 и жёлтый текст
 SansSerif 72, у текста динамическое свойство *Text* = `"" + n`.
@@ -20,10 +20,10 @@ SansSerif 72, у текста динамическое свойство *Text* =
 ## Модификации
 
 Все фрагменты вводятся в соответствующие поля свойств AnyLogic.
-`get_Main()` — ссылка на корневой объект, её генерирует AnyLogic.
+`get_Model()` — ссылка на корневой объект `Model` (так он назван в методических указаниях), её генерирует AnyLogic.
 
 ### 1. Начало счёта с произвольного числа
-`Main`: параметр `start` (int, например 123). *Main → On startup*:
+`Model`: параметр `start` (int, например 123). *Model → On startup*:
 ```java
 counter0.n = start % 10;
 counter1.n = start / 10 % 10;
@@ -31,9 +31,9 @@ counter2.n = start / 100 % 10;
 ```
 
 ### 2. Переменная со значением счётчика
-`Main`: переменная `int value`. В `Counter` в конец кода *On receive* порта `tick`:
+`Model`: переменная `int value`. В `Counter` в конец кода *On receive* порта `tick`:
 ```java
-get_Main().value = get_Main().counter2.n * 100 + get_Main().counter1.n * 10 + get_Main().counter0.n;
+get_Model().value = get_Model().counter2.n * 100 + get_Model().counter1.n * 10 + get_Model().counter0.n;
 ```
 Значение можно наблюдать в окне переменной или выводить на график (Time Plot).
 
@@ -43,7 +43,8 @@ get_Main().value = get_Main().counter2.n * 100 + get_Main().counter1.n * 10 + ge
 if (n != 0) { n--; } else { n = 9; overflow.send(msg); }
 ```
 Начальное число задаётся как в п. 1. Остановка на нуле, если нужна:
-`if (value == 0) gen.event.reset();` (в `Main`, после обновления `value`).
+`if (get_Model().value == 0) get_Model().gen.event.reset();`
+(в `Counter`, сразу после обновления `value`, см. п. 2).
 
 ### 4. Чётные и нечётные цифры разным цветом
 Текст в `Counter`, *Color* (динамическое): `n % 2 == 0 ? yellow : cyan`.
@@ -54,15 +55,15 @@ if (n != 0) { n--; } else { n = 9; overflow.send(msg); }
 ```java
 if (++cnt == k) { cnt = 0; out.send(msg); }
 ```
-В `Main`: `divider` (k = 7 для п. 5, k = 2 для п. 8), `gen.tick → divider.in`,
+В `Model`: `divider` (k = 7 для п. 5, k = 2 для п. 8), `gen.tick → divider.in`,
 `divider.out → counterB0.tick → counterB1 → counterB2`. Выходной порт генератора
 соединён сразу с двумя портами, поэтому сообщение получают оба счётчика.
 
 ### 6. Мигание цифр с частотой, задаваемой бегунком
-`Main`: переменная `double blinkFreq = 1` и бегунок 0,5–10 Гц, связанный с ней.
+`Model`: переменная `double blinkFreq = 1` и бегунок 0,5–10 Гц, связанный с ней.
 Текст в `Counter`, *Visible* (динамическое):
 ```java
-((int) (time() * 2 * get_Main().blinkFreq)) % 2 == 0
+((int) (time() * 2 * get_Model().blinkFreq)) % 2 == 0
 ```
 
 ### 7. Красный фон при нуле, синий при остальных значениях
@@ -74,7 +75,7 @@ if (++cnt == k) { cnt = 0; out.send(msg); }
 if (n < base - 1) { n++; } else { n = 0; overflow.send(msg); }
 ```
 Текст: `Integer.toString(n, base).toUpperCase()`.
-В `Main`: `counterH0..H2` с `base = 16` и `counterBin0..7` с `base = 2`,
+В `Model`: `counterH0..H2` с `base = 16` и `counterBin0..7` с `base = 2`,
 у первого разряда каждой цепочки вход соединён с `gen.tick`.
 
 ### 11. Мигание изображения импульса синхронно с тиками

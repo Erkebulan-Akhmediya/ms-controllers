@@ -3,6 +3,7 @@
  * ВЕДУЩАЯ плата: счётчик электроэнергии (ЛР № 5) + передача данных шлюзу по I2C.
  *
  * Вариант 1: U = 220 В, f = 50 Гц, циклов регистрации max/min тока - 50,
+ * (отсчёты распределены на одном периоде сети; генератор в Tinkercad - 50 Гц),
  * задержка вывода на дисплей - 1000 мкс, скорость I2C - 10 кбит/с,
  * адрес ведомой платы - 1, задержка отправки данных - 1000 мкс.
  *
@@ -15,6 +16,7 @@
 
 const uint8_t SLAVE_ADDR = 1;            // адрес ведомой платы
 const float VOLTAGE = 220.0;             // напряжение сети, В
+const float FREQUENCY = 50.0;            // частота переменного тока, Гц
 const int CYCLES = 50;                   // циклов регистрации max/min тока
 const unsigned int LCD_DELAY_US = 1000;  // задержка вывода на дисплей, мкс
 const unsigned int SEND_DELAY_US = 1000; // задержка отправки данных, мкс
@@ -70,7 +72,12 @@ void setup() {
 void loop() {
   static uint32_t seq = 0;
   int maxCurrent = 0, minCurrent = 1000;
+  // CYCLES отсчётов равномерно распределены на одном периоде 1/FREQUENCY (20 мс при 50 Гц),
+  // поэтому максимум синусоиды гарантированно попадает в выборку (шаг 400 мкс = 7,2 градуса).
+  const unsigned long stepUs = (unsigned long)(1000000.0 / FREQUENCY / CYCLES);
+  unsigned long t0 = micros();
   for (int i = 0; i < CYCLES; i++) {             // регистрация max и min тока
+    while (micros() - t0 < (unsigned long)i * stepUs) {}
     int current = analogRead(CURRENT_PIN);
     if (current >= maxCurrent) maxCurrent = current;
     else if (current <= minCurrent) minCurrent = current;
