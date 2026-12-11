@@ -1,0 +1,53 @@
+{
+  "name": "ms-controllers-demo",
+  "productName": "Контроллеры и имитаторы",
+  "version": "1.0.0",
+  "description": "Демонстрация и имитация проектов: система управления микроклиматом и лабораторные работы по IoT",
+  "main": "main.js",
+  "author": "ms-controllers",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist:win10": "node tools/gen-code.js && electron-builder --win portable --x64 -c.portable.artifactName=ms-controllers-win10-11-x64.exe",
+    "dist:win7": "node tools/gen-code.js && electron-builder --win portable --ia32 -c.electronVersion=22.3.27 -c.portable.artifactName=ms-controllers-win7-8.1.exe",
+    "dist": "npm run dist:win10 && npm run dist:win7"
+  },
+  "devDependencies": {
+    "electron": "45.7.0",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "kz.ms-controllers.demo",
+    "productName": "Контроллеры и имитаторы",
+    "executableName": "ms-controllers",
+    "copyright": "MIT",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "renderer/**/*",
+      "build/icon.png",
+      "package.json"
+    ],
+    "asar": true,
+    "compression": "maximum",
+    "electronLanguages": [
+      "ru",
+      "en-US"
+    ],
+    "win": {
+      "icon": "build/icon.ico"
+    },
+    "portable": {
+      "requestExecutionLevel": "user",
+      "unpackDirName": "ms-controllers-demo"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Erkebulan-Akhmediya/ms-controllers.git"
+  }
+}
