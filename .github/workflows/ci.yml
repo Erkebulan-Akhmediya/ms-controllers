@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+      - run: python -m microclimate experiments --out build/docs --quick
+
+  arduino:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: arduino/compile-sketches@v1
+        with:
+          fqbn: arduino:avr:uno
+          libraries: |
+            - name: LiquidCrystal
+            - name: Servo
+          sketch-paths: |
+            - firmware/microclimate_controller
+            - labs/lab05_energy_meter
+            - labs/lab06_i2c/master_meter
+            - labs/lab06_i2c/slave_gateway
+            - labs/lab07_temperature
+            - labs/lab08_pir
+            - labs/lab09_smart_home
+            - labs/lab10_smart_garden
+            - labs/lab11_smart_city
+            - labs/lab11_smart_city_light
+            - labs/lab12_smart_garage

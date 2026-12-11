@@ -1,0 +1,5 @@
+numpy>=1.24
+matplotlib>=3.7
+pytest>=7.0
+# для полунатурного режима с реальной платой Arduino:
+# pyserial>=3.5

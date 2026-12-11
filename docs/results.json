@@ -1,0 +1,320 @@
+{
+ "E1": {
+  "onoff": {
+   "comfort_t_pct": 100.0,
+   "comfort_rh_pct": 78.27160493827161,
+   "comfort_co2_pct": 90.18518518518519,
+   "comfort_all_pct": 68.45679012345678,
+   "discomfort_deg_h": 0.0,
+   "iae_deg_h": 3.0113232336992803,
+   "co2_max_ppm": 1044.4994677956847,
+   "co2_mean_ppm": 891.9317668278235,
+   "t_min_occ": 21.230237219132242,
+   "t_max_occ": 22.881766639304747,
+   "energy_kwh": 118.42883945386848,
+   "energy_heater_kwh": 98.77801722544251,
+   "energy_cooler_kwh": 0.0,
+   "energy_fan_kwh": 2.130822228426004,
+   "energy_humidifier_kwh": 17.519999999999964,
+   "peak_power_kw": 10.227691505288732,
+   "heater_starts": 94,
+   "cooler_starts": 0,
+   "fan_starts": 22
+  },
+  "pid": {
+   "comfort_t_pct": 100.0,
+   "comfort_rh_pct": 24.074074074074073,
+   "comfort_co2_pct": 100.0,
+   "comfort_all_pct": 24.074074074074073,
+   "discomfort_deg_h": 0.0,
+   "iae_deg_h": 0.5264612062408524,
+   "co2_max_ppm": 927.8128993165312,
+   "co2_mean_ppm": 799.02832665779,
+   "t_min_occ": 21.62479024692028,
+   "t_max_occ": 22.372050364572946,
+   "energy_kwh": 126.3361320436366,
+   "energy_heater_kwh": 104.20707074378711,
+   "energy_cooler_kwh": 0.589516327085943,
+   "energy_fan_kwh": 1.8419852878151413,
+   "energy_humidifier_kwh": 19.69755968494839,
+   "peak_power_kw": 8.686618361252975,
+   "heater_starts": 211,
+   "cooler_starts": 75,
+   "fan_starts": 31
+  },
+  "intelligent": {
+   "comfort_t_pct": 100.0,
+   "comfort_rh_pct": 100.0,
+   "comfort_co2_pct": 100.0,
+   "comfort_all_pct": 100.0,
+   "discomfort_deg_h": 0.0,
+   "iae_deg_h": 0.2963277541241825,
+   "co2_max_ppm": 914.3051678997297,
+   "co2_mean_ppm": 868.9281806933191,
+   "t_min_occ": 21.799006049449403,
+   "t_max_occ": 22.28320918860521,
+   "energy_kwh": 97.07802038122533,
+   "energy_heater_kwh": 78.65828271160818,
+   "energy_cooler_kwh": 0.0,
+   "energy_fan_kwh": 0.9209972251727124,
+   "energy_humidifier_kwh": 17.49874044444443,
+   "peak_power_kw": 9.798009848230551,
+   "heater_starts": 12,
+   "cooler_starts": 0,
+   "fan_starts": 3
+  }
+ },
+ "E2": {
+  "onoff": {
+   "comfort_t_pct": 82.77777777777777,
+   "comfort_rh_pct": 100.0,
+   "comfort_co2_pct": 90.18518518518519,
+   "comfort_all_pct": 75.12345679012346,
+   "discomfort_deg_h": 0.16765733417197057,
+   "iae_deg_h": 5.125719579226945,
+   "co2_max_ppm": 1044.4994677956847,
+   "co2_mean_ppm": 891.9317668278235,
+   "t_min_occ": 23.71851845945797,
+   "t_max_occ": 25.28672848680044,
+   "energy_kwh": 21.50386831267994,
+   "energy_heater_kwh": 2.5111110813703412,
+   "energy_cooler_kwh": 16.861935002883595,
+   "energy_fan_kwh": 2.130822228426004,
+   "energy_humidifier_kwh": 0.0,
+   "peak_power_kw": 7.689363323197347,
+   "heater_starts": 6,
+   "cooler_starts": 52,
+   "fan_starts": 22
+  },
+  "pid": {
+   "comfort_t_pct": 100.0,
+   "comfort_rh_pct": 100.0,
+   "comfort_co2_pct": 100.0,
+   "comfort_all_pct": 100.0,
+   "discomfort_deg_h": 0.0,
+   "iae_deg_h": 1.3794347216642182,
+   "co2_max_ppm": 927.8128993165312,
+   "co2_mean_ppm": 799.02832665779,
+   "t_min_occ": 23.529993826727544,
+   "t_max_occ": 24.748815114101646,
+   "energy_kwh": 24.76811671855502,
+   "energy_heater_kwh": 3.8764946654971233,
+   "energy_cooler_kwh": 19.049636765242756,
+   "energy_fan_kwh": 1.8419852878151413,
+   "energy_humidifier_kwh": 0.0,
+   "peak_power_kw": 2.4998123961705923,
+   "heater_starts": 925,
+   "cooler_starts": 160,
+   "fan_starts": 31
+  },
+  "intelligent": {
+   "comfort_t_pct": 100.0,
+   "comfort_rh_pct": 100.0,
+   "comfort_co2_pct": 100.0,
+   "comfort_all_pct": 100.0,
+   "discomfort_deg_h": 0.0,
+   "iae_deg_h": 0.4226425380660993,
+   "co2_max_ppm": 914.3051678997297,
+   "co2_mean_ppm": 868.9281806933191,
+   "t_min_occ": 23.679686221891536,
+   "t_max_occ": 24.354673322375167,
+   "energy_kwh": 15.66540748625696,
+   "energy_heater_kwh": 0.0,
+   "energy_cooler_kwh": 14.744410261084248,
+   "energy_fan_kwh": 0.9209972251727124,
+   "energy_humidifier_kwh": 0.0,
+   "peak_power_kw": 2.11148684430811,
+   "heater_starts": 0,
+   "cooler_starts": 4,
+   "fan_starts": 3
+  }
+ },
+ "E3": {
+  "pid": {
+   "comfort_t_pct": 96.69753086419753,
+   "comfort_rh_pct": 24.012345679012345,
+   "comfort_co2_pct": 100.0,
+   "comfort_all_pct": 24.012345679012345,
+   "discomfort_deg_h": 0.2991269592215575,
+   "iae_deg_h": 1.241152488886301,
+   "co2_max_ppm": 927.8128993165312,
+   "co2_mean_ppm": 799.0237288015285,
+   "t_min_occ": 19.252298997880352,
+   "t_max_occ": 22.372050364572946,
+   "energy_kwh": 127.69750663296198,
+   "energy_heater_kwh": 105.6553599966547,
+   "energy_cooler_kwh": 0.5938715555400104,
+   "energy_fan_kwh": 1.7507609599501812,
+   "energy_humidifier_kwh": 19.69751412081709,
+   "peak_power_kw": 9.81693802552787,
+   "heater_starts": 204,
+   "cooler_starts": 76,
+   "fan_starts": 31
+  },
+  "intelligent": {
+   "comfort_t_pct": 93.82716049382717,
+   "comfort_rh_pct": 85.37037037037037,
+   "comfort_co2_pct": 100.0,
+   "comfort_all_pct": 80.46296296296296,
+   "discomfort_deg_h": 1.5730568117235124,
+   "iae_deg_h": 2.5271255040552565,
+   "co2_max_ppm": 977.3641285565448,
+   "co2_mean_ppm": 868.5822025411164,
+   "t_min_occ": 15.757296992689994,
+   "t_max_occ": 22.28320918860521,
+   "energy_kwh": 97.12927911662761,
+   "energy_heater_kwh": 79.50230760969158,
+   "energy_cooler_kwh": 0.0,
+   "energy_fan_kwh": 0.8786235069360377,
+   "energy_humidifier_kwh": 16.748347999999986,
+   "peak_power_kw": 9.798009848230551,
+   "heater_starts": 12,
+   "cooler_starts": 0,
+   "fan_starts": 4
+  },
+  "events": [
+   [
+    0.0,
+    "уставка 22.0 -> 17.0 °C (eco)"
+   ],
+   [
+    22410.0,
+    "уставка 17.0 -> 22.0 °C (preheat)"
+   ],
+   [
+    37920.0,
+    "обнаружено открытое окно: нагрев и вентиляция приостановлены"
+   ],
+   [
+    65390.0,
+    "уставка 22.0 -> 17.0 °C (eco)"
+   ]
+  ]
+ },
+ "E4": {
+  "no_diag": {
+   "comfort_t_pct": 100.0,
+   "comfort_rh_pct": 97.5925925925926,
+   "comfort_co2_pct": 56.666666666666664,
+   "comfort_all_pct": 54.25925925925926,
+   "discomfort_deg_h": 0.0,
+   "iae_deg_h": 0.708000274758042,
+   "co2_max_ppm": 2667.2607367558235,
+   "co2_mean_ppm": 1435.3631384078649,
+   "t_min_occ": 21.647040697101424,
+   "t_max_occ": 22.5058747424432,
+   "energy_kwh": 83.8670683602243,
+   "energy_heater_kwh": 72.19547338767953,
+   "energy_cooler_kwh": 0.0,
+   "energy_fan_kwh": 0.5669411947669979,
+   "energy_humidifier_kwh": 11.104653777777767,
+   "peak_power_kw": 9.798009848230551,
+   "heater_starts": 13,
+   "cooler_starts": 0,
+   "fan_starts": 3
+  },
+  "diag": {
+   "comfort_t_pct": 93.0246913580247,
+   "comfort_rh_pct": 100.0,
+   "comfort_co2_pct": 98.20987654320987,
+   "comfort_all_pct": 91.23456790123457,
+   "discomfort_deg_h": 0.21091779493467347,
+   "iae_deg_h": 1.4211264510127,
+   "co2_max_ppm": 1030.5917128925405,
+   "co2_mean_ppm": 890.5813525930349,
+   "t_min_occ": 21.742429745386808,
+   "t_max_occ": 23.5649659420228,
+   "energy_kwh": 95.9625794765923,
+   "energy_heater_kwh": 78.0827569768247,
+   "energy_cooler_kwh": 0.0,
+   "energy_fan_kwh": 0.8163931664342826,
+   "energy_humidifier_kwh": 17.063429333333318,
+   "peak_power_kw": 9.798009848230551,
+   "heater_starts": 15,
+   "cooler_starts": 0,
+   "fan_starts": 3
+  },
+  "events": [
+   [
+    0.0,
+    "уставка 22.0 -> 17.0 °C (eco)"
+   ],
+   [
+    22410.0,
+    "уставка 17.0 -> 22.0 °C (preheat)"
+   ],
+   [
+    33660.0,
+    "отказ датчика CO2: вентиляция по присутствию"
+   ],
+   [
+    46800.0,
+    "датчик CO2 восстановлен"
+   ],
+   [
+    50430.0,
+    "отказ датчика температуры: переход на управление по модели"
+   ],
+   [
+    54000.0,
+    "датчик температуры восстановлен"
+   ],
+   [
+    65390.0,
+    "уставка 22.0 -> 17.0 °C (eco)"
+   ]
+  ]
+ },
+ "E5": {
+  "best_params": {
+   "kp": 0.3,
+   "ti": 1800.0,
+   "fuzzy_scale": 1.1
+  },
+  "J_base": 97.07802038122533,
+  "J_tuned": 93.55672802098837,
+  "base": {
+   "comfort_t_pct": 100.0,
+   "comfort_rh_pct": 100.0,
+   "comfort_co2_pct": 100.0,
+   "comfort_all_pct": 100.0,
+   "discomfort_deg_h": 0.0,
+   "iae_deg_h": 0.2963277541241825,
+   "co2_max_ppm": 914.3051678997297,
+   "co2_mean_ppm": 868.9281806933191,
+   "t_min_occ": 21.799006049449403,
+   "t_max_occ": 22.28320918860521,
+   "energy_kwh": 97.07802038122533,
+   "energy_heater_kwh": 78.65828271160818,
+   "energy_cooler_kwh": 0.0,
+   "energy_fan_kwh": 0.9209972251727124,
+   "energy_humidifier_kwh": 17.49874044444443,
+   "peak_power_kw": 9.798009848230551,
+   "heater_starts": 12,
+   "cooler_starts": 0,
+   "fan_starts": 3
+  },
+  "tuned": {
+   "comfort_t_pct": 100.0,
+   "comfort_rh_pct": 100.0,
+   "comfort_co2_pct": 100.0,
+   "comfort_all_pct": 100.0,
+   "discomfort_deg_h": 0.0,
+   "iae_deg_h": 0.8984028061314923,
+   "co2_max_ppm": 972.7324901777286,
+   "co2_mean_ppm": 922.8677148936625,
+   "t_min_occ": 21.612157896680277,
+   "t_max_occ": 22.538528412776373,
+   "energy_kwh": 93.55672802098837,
+   "energy_heater_kwh": 76.31594577688571,
+   "energy_cooler_kwh": 0.0,
+   "energy_fan_kwh": 0.6627813552137988,
+   "energy_humidifier_kwh": 16.57800088888886,
+   "peak_power_kw": 9.789961370615172,
+   "heater_starts": 5,
+   "cooler_starts": 0,
+   "fan_starts": 1
+  },
+  "grid_size": 36
+ }
+}
